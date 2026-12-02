@@ -24,7 +24,7 @@ const RKP = {
     {
       role: "Lead Software Engineer",
       company: "iBase-t",
-      period: "Jun 2021 – Present",
+      period: "Jul 2024 – Present",
       current: true,
       description: "Leading the Development Team, driving engineering decisions for large-scale enterprise platforms — shipping high-quality software used by global teams.",
       highlights: [
